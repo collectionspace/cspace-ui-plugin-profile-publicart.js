@@ -65,17 +65,8 @@ export default (configContext) => {
           },
         },
         homeLocationGroupList: {
-          homeLocationGroup: {
-            homeLocation: {
-              [config]: {
-                searchDisabled: true,
-              },
-            },
-            homeLocationNote: {
-              [config]: {
-                searchDisabled: true,
-              },
-            },
+          [config]: {
+            searchDisabled: true,
           },
         },
         objectNameList: {
